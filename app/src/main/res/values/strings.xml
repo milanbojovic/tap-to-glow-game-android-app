@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Tap to Glow</string>
+    <string name="video_folder_dialog_title">Izbor foldera za screensaver</string>
+    <string name="video_folder_dialog_message">Molim vas izaberite folder sa video snimcima koji ce se pustati kao screensaver kada ekran nije aktivan.</string>
+    <string name="video_folder_dialog_confirm">Izaberi folder</string>
+    <string name="video_folder_dialog_skip">Preskoci</string>
+    <string name="admin_menu_title">Screensaver podesavanja</string>
+    <string name="admin_change_folder">Promeni video folder</string>
+    <string name="admin_disable_screensaver">Iskljuci screensaver</string>
+    <string name="admin_enable_screensaver">Ukljuci screensaver</string>
+    <string name="admin_change_timeout">Promeni vreme neaktivnosti (%1$d s)</string>
+    <string name="admin_timeout_title">Izaberi vreme neaktivnosti</string>
+    <string name="admin_timeout_option">%1$d sekundi</string>
+</resources>
